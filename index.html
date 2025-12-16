@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Letters Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="letter-display" id="letterDisplay">
+            Press SPACE to start!
+        </div>
+        
+        <div class="options-container" id="optionsContainer">
+            <!-- Options will be dynamically generated -->
+        </div>
+        
+        <div class="feedback-overlay" id="feedbackOverlay">
+            <div class="x-mark" id="xMark">✗</div>
+        </div>
+        
+        <canvas id="confettiCanvas"></canvas>
+        
+        <div class="instructions">
+            Use ← → arrows to choose, ENTER to select, SPACE for new letter
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
